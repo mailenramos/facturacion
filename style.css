@@ -1,0 +1,153 @@
+/* ===== GENERAL ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+header a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header a.active {
+  color: #ffcf00;
+}
+
+header a:hover {
+  color: #ffcf00;
+}
+
+/* ===== FORMULARIO ===== */
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.actions {
+  width: 100%;
+  max-width: 500px;
+  text-align: right;
+  margin-bottom: 1rem;
+}
+
+button {
+  background: #000;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #333;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+.nuevito{
+  margin-bottom:20px;
+}
+/* Inputs y select */
+input, select {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  color: #333;
+  background-color: #fafafa;
+  width: 90%;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+input:focus, select:focus {
+  border-color: #000;
+  background-color: #fff;
+}
+
+.recibos {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+
+.recibo {
+  display: flex;
+  margin: 0;
+  flex-direction: row;
+  text-align: left;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px 25px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.recibo strong {
+  font-size: 16px;
+  color: #222;
+  display: block;
+}
+
+.recibo small {
+  color: #666;
+  font-size: 13px;
+}
+
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  form {
+    padding: 15px;
+  }
+
+  .actions button {
+    width: 100%;
+    text-align: center;
+  }
+   .recibo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .recibo button {
+    width: 100%;
+  }
+}
